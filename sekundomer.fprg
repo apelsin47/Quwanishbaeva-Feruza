@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="sekundomer"/>
+        <attribute name="authors" value="8Taq"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-09 03:20:36 "/>
+        <attribute name="created" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjE1OjM5ICI7MjMyOA=="/>
+        <attribute name="edited" value="OFRhcTtESUdJVEFMX1VaOzIwMjYtMTItMDk7IjAzOjIwOjM2ICI7MTsyNDI5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="i, jami" type="Integer" array="False" size=""/>
+            <assign variable="jami" expression="1"/>
+            <for variable="i" start="0" end="60" direction="inc" step="15">
+                <output expression="i" newline="True"/>
+                <assign variable="jami" expression="jami+i"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>
